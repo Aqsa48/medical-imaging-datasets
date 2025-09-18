@@ -1,0 +1,5 @@
+image_id,patient_id,split,label
+sample_01.png,PAT_001,train,0
+sample_02.png,PAT_002,train,1
+sample_03.png,PAT_003,val,0
+sample_04.png,PAT_004,test,1
